@@ -505,7 +505,7 @@ if __name__ == "__main__":
     api_key = os.environ.get("OPENAI_API_KEY")
     chat_instance = ChatGPTAPIClient(api_key)
 
-    print("Wagwarn nigga")
+    print("Hello good Sir")
     print("List and load previous conversations using /list, /load <ident>")
     print("Set your model using /model")
     print("Set your temperature using /temp")
