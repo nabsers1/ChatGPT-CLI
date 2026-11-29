@@ -66,6 +66,7 @@ class FileHandler:
             print(f"Error reading DOCX file {file_path}: {e}")
             return ""
 
+    @staticmethod
     def collect_files_in_dir(dir_path):
 
         collected_files = []

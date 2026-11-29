@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a092b71d-07b5-425f-b6e7-540c86ac02e4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../6DOFSim/.idea/6DOFSim.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/image test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../6DOFSim/flat_earth_eom.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ChatGPT Interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/ChatGPT Interface.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="66" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;nabsers1&quot;
+  }
+}</component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="db6146eb-2365-4caa-af6e-f5c08951dbad" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/nabsers1/FlightSim.git",
+    "accountId": "db6146eb-2365-4caa-af6e-f5c08951dbad"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="9.700076586130883E-4" />
+      <entry key="MS500" value="0.3281434012331617" />
+      <entry key="S2" value="2.096331002315942" />
+      <entry key="S5" value="5.807370117089671" />
+      <entry key="S10" value="12.619963685788017" />
+      <entry key="S30" value="34.354148423729285" />
+      <entry key="S60" value="56.25133803438108" />
+      <entry key="M2" value="94.34417807283151" />
+      <entry key="M5" value="205.98389503405582" />
+      <entry key="M10" value="333.18490819922425" />
+      <entry key="M15" value="405.70532601564145" />
+      <entry key="M30" value="503.97390222022034" />
+      <entry key="H1" value="566.0236329103544" />
+      <entry key="H2" value="601.0177136927961" />
+      <entry key="H4" value="619.6178626463878" />
+      <entry key="D1" value="635.7137839969655" />
+      <entry key="W1" value="638.5291517915206" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000000000297153" />
+      <entry key="MS500" value="1.0078450589315544" />
+      <entry key="S2" value="1.29761105033544" />
+      <entry key="S5" value="1.6158293080003288" />
+      <entry key="S10" value="1.7861183234993103" />
+      <entry key="S30" value="2.100135168982404" />
+      <entry key="S60" value="2.6096389329628678" />
+      <entry key="M2" value="3.3257430866382656" />
+      <entry key="M5" value="4.319592755813792" />
+      <entry key="M10" value="4.958928595770955" />
+      <entry key="M15" value="5.246878710696058" />
+      <entry key="M30" value="5.5890098028425275" />
+      <entry key="H1" value="5.784820948813368" />
+      <entry key="H2" value="5.88983881148524" />
+      <entry key="H4" value="5.944256543813199" />
+      <entry key="D1" value="5.990615612375459" />
+      <entry key="W1" value="5.998657052606962" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0059852606143264405" />
+      <entry key="MS500" value="0.556469653246939" />
+      <entry key="S2" value="2.911622248774732" />
+      <entry key="S5" value="7.109974067080076" />
+      <entry key="S10" value="14.20767592174532" />
+      <entry key="S30" value="36.36378538547916" />
+      <entry key="S60" value="58.799035371274584" />
+      <entry key="M2" value="97.62197264599868" />
+      <entry key="M5" value="210.2666232450148" />
+      <entry key="M10" value="338.1167241742087" />
+      <entry key="M15" value="410.9310814039337" />
+      <entry key="M30" value="509.55038557388" />
+      <entry key="H1" value="571.8015941672683" />
+      <entry key="H2" value="606.9039579262064" />
+      <entry key="H4" value="625.5602785881888" />
+      <entry key="D1" value="641.7040866369119" />
+      <entry key="W1" value="644.527763979274" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="33Nqzw7iDoqCMvjYC6YyNFgElTk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.ChatGPT Interface.executor": "Run",
+    "Python.Test.executor": "Run",
+    "Python.image test.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/nabee/PycharmProjects/ChatGPTAPI",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a092b71d-07b5-425f-b6e7-540c86ac02e4" name="Changes" comment="" />
+      <created>1759168144497</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759168144497</updated>
+      <workItem from="1759168145691" duration="23851000" />
+      <workItem from="1759789702687" duration="48383000" />
+      <workItem from="1761054369765" duration="11049000" />
+      <workItem from="1761585298393" duration="782000" />
+      <workItem from="1761586108832" duration="992000" />
+      <workItem from="1762817202707" duration="10770000" />
+      <workItem from="1763493569944" duration="971000" />
+      <workItem from="1764699128373" duration="751000" />
+      <workItem from="1770299487802" duration="1859000" />
+      <workItem from="1784670850670" duration="11375000" />
+      <workItem from="1790289111191" duration="3834000" />
+      <workItem from="1795810072459" duration="27000" />
+      <workItem from="1795991327408" duration="2665000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ChatGPTAPI$Test.coverage" NAME="Test Coverage Results" MODIFIED="1759855657222" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ChatGPTAPI$image_test.coverage" NAME="image test Coverage Results" MODIFIED="1760315427271" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ChatGPTAPI$ChatGPT_Interface.coverage" NAME="ChatGPT Interface Coverage Results" MODIFIED="1790289654997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
